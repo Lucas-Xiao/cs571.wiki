@@ -4,6 +4,7 @@
 * [Solving Large Scale Linear Prediction Problems Using Stochastic Gradient Descent Algorithms](http://www.machinelearning.org/proceedings/icml2004/papers/12.ps), Tong Zhang, ICML, 2004.
 * [Large-Scale Machine Learning with Stochastic Gradient Descent](http://leon.bottou.org/publications/pdf/compstat-2010.pdf), Léon Bottou, COMPSTAT, 2010.
 * [Adaptive Subgradient Methods for Online Learning and Stochastic Optimization](http://www.jmlr.org/papers/volume12/duchi11a/duchi11a.pdf), John Duchi et. al., JMLR, 2012.
+* [ADADELTA: An Adaptive Learning Rate Method](http://arxiv.org/pdf/1212.5701.pdf), Matthew D. Zeiler, arXiv:1212.5701, 2012.
 
 ## Part-of-Speech Tagging
 
