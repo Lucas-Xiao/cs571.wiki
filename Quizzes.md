@@ -31,7 +31,7 @@ mvn compile
    ```
 
 * Try to build the most accurate model by applying:
- * Different [learning algorithms](../cs571/tree/master/src/main/java/edu/emory/mathcs/nlp/learn/optimization) using different hyper-parameters.
+ * Different [learning algorithms](../blob/master/src/main/java/edu/emory/mathcs/nlp/learn/optimization) using different hyper-parameters.
  * Different [feature extractors](../blob/master/src/main/java/edu/emory/mathcs/nlp/component/pos/POSFeatureTemplate.java).
 * Create a wiki page `Part-of-Speech Tagging on WSJ` page under your repository and report your findings.
 * The top scorers win extra credits.
