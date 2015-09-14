@@ -16,6 +16,7 @@
 
 ## Dependency Parsing
 
+* [Incrementality in Deterministic Dependency Parsing](http://www.aclweb.org/anthology/W04-0308.pdf), Nivre, ACL-W, 2004.
 * [An Efficient Algorithm for Projective Dependency Parsing](http://stp.lingfil.uu.se/~nivre/docs/iwpt03.pdf), Nivre, IWPT, 2003.
 * [Dynamic Programming for Linear-Time Incremental Parsing](https://aclweb.org/anthology/P/P10/P10-1110.pdf), Huang and Sagae, ACL, 2010.
 * [A Dynamic Oracle for Arc-Eager Dependency Parsing](http://www.aclweb.org/anthology/C12-1059), Goldberg and Nivre, 
