@@ -21,3 +21,17 @@ mvn compile
  * Averaging vs. non-averaging.
  * L2-regularization (extra credit).
 * Create a wiki page `Part-of-Speech Tagging Results` under your repository and report your findings.
+
+## Quiz 2
+
+* Run the [POSTrain](../blob/master/src/main/java/edu/emory/mathcs/nlp/bin/POSTrain.java) using the following parameters:
+
+   ```
+   -c src/main/resources/configuration/config_train_pos.xml -t wsj/pos/trn -d wsj/pos/dev -te pos -de pos
+   ```
+
+* Try to build the most accurate model by applying:
+ * Different [learning algorithms](../cs571/tree/master/src/main/java/edu/emory/mathcs/nlp/learn/optimization) using different hyper-parameters.
+ * Different [feature extractors](../blob/master/src/main/java/edu/emory/mathcs/nlp/component/pos/POSFeatureTemplate.java).
+* Create a wiki page `Part-of-Speech Tagging on WSJ` page under your repository and report your findings.
+* The top scorers win extra credits.
