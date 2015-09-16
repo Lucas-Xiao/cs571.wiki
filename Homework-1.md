@@ -1,5 +1,3 @@
-# Homework 1
-
 ## Dependency Parsing
 
 Your task is to implement a dependency parser reaching to the state-of-the-art accuracy and speed. You are allowed to work in groups of at most 2.  Submit your work by Oct. 7th before the class.
