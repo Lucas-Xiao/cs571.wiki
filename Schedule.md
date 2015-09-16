@@ -6,7 +6,7 @@
 |09/07| Labor day |  |  |
 |09/09| [Dependency parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/dependency_parsing.pdf) |  |  |
 |09/14| [Dependency parsing]() |  | [quiz 2](Quizzes#quiz-2) |
-|09/16| [Structured prediction]() |  | hw1 |
+|09/16| [Structured prediction]() |  | [hw1](Homework-1) |
 |09/21| [Regression algorithms]() |  |  |
 |09/23| [Artificial neural networks]() |  | quiz 3  |
 |09/28| [Word embeddings]() |  |  |
