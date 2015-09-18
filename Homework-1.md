@@ -2,7 +2,7 @@
 
 Your task is to implement a dependency parser reaching to the state-of-the-art accuracy and speed. You are allowed to work in groups of at most 2.  Submit your work by Oct. 7th before the class.
 
-* Download the standard [dataset](http://mathcs.emory.edu/%7Echoi/courses/cs571/dat/wsj-pos.tgz).
+* Download the standard [dataset](http://mathcs.emory.edu/%7Echoi/courses/cs571/dat/wsj-dep.tgz).
 * Implement a transition-based dependency parser using Nivre's [arc-eager](http://www.aclweb.org/anthology/W04-0308.pdf) algorithm using our architecture.
 * Improve your parser in various ways.
 * Evaluate the accuracy of your parser (UAS and LAS) for both Malt and Stanford dependency formats.
