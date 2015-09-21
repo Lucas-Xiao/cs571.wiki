@@ -35,3 +35,9 @@ mvn compile
  * Different [feature extractors](../blob/master/src/main/java/edu/emory/mathcs/nlp/component/pos/POSFeatureTemplate.java).
 * Create a wiki page `Part-of-Speech Tagging on WSJ` page under your repository and report your findings.
 * The top scorers win extra credits.
+
+## Quiz 3
+
+* Create unit tests for [`DEPNode`](../blob/master/src/main/java/edu/emory/mathcs/nlp/component/dep/DEPNode.java) under [`DEPNodeTest`](../blob/master/src/test/java/edu/emory/mathcs/nlp/component/dep/DEPNodeTest.java).
+ * Fill the `test` method that assesses important methods in `DEPNode`.
+* The objective of this quiz is to be familiarized with the APIs in `DEPNode`, which is important for the homework #1.  There are many functionalities already built into this class so please take a close look at this class.
