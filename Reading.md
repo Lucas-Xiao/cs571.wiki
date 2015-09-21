@@ -24,3 +24,11 @@ COLING, 2012.
 * [Transition-based Dependency Parsing with Selectional Branching](http://www.aclweb.org/anthology/P13-1104), Choi and McCallum, ACL, 2013.
 * [Online Large-Margin Training of Dependency Parsers](https://aclweb.org/anthology/P/P05/P05-1012.pdf), McDonald, ACL, 2005.
 * [Online Learning of Approximate Dependency Parsing Algorithms](http://www.aclweb.org/anthology/E06-1011), McDonald and Pereira, EACL, 2006.
+
+## Word Embeddings
+
+* [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), Mikolov et. al., ICLR, 2013.
+* [Distributed Representations of Words and Phrases and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf), 
+Mikolov et. al., NIPS, 2013.
+* [word2vec Explained: Deriving Mikolov et al.’s Negative-Sampling Word-Embedding Method](http://arxiv.org/pdf/1402.3722v1.pdf), Goldberg and Omer Levy, arXiv:1402.3722, 2014.
+* [word2vec Parameter Learning Explained](http://arxiv.org/pdf/1411.2738v1.pdf), Rong, arXiv:1411.2738, 2014
