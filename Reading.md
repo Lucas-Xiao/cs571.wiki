@@ -25,6 +25,10 @@ COLING, 2012.
 * [Online Large-Margin Training of Dependency Parsers](https://aclweb.org/anthology/P/P05/P05-1012.pdf), McDonald, ACL, 2005.
 * [Online Learning of Approximate Dependency Parsing Algorithms](http://www.aclweb.org/anthology/E06-1011), McDonald and Pereira, EACL, 2006.
 
+## Neural Network
+
+* [The Backpropagation Algorithm](http://page.mi.fu-berlin.de/rojas/neural/chapter/K7.pdf), Chapter 7 of [Neural Networks - A Systematic Introduction](http://page.mi.fu-berlin.de/rojas/neural/), Raul Rojas.
+
 ## Word Embeddings
 
 * [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), Mikolov et. al., ICLR, 2013.
