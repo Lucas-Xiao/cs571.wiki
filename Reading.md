@@ -36,3 +36,4 @@ COLING, 2012.
 Mikolov et. al., NIPS, 2013.
 * [word2vec Explained: Deriving Mikolov et al.’s Negative-Sampling Word-Embedding Method](http://arxiv.org/pdf/1402.3722v1.pdf), Goldberg and Omer Levy, arXiv:1402.3722, 2014.
 * [word2vec Parameter Learning Explained](http://arxiv.org/pdf/1411.2738v1.pdf), Rong, arXiv:1411.2738, 2014
+* [Linguistic Regularities in Sparse and Explicit Word Representations](https://aclweb.org/anthology/W/W14/W14-1618.pdf), Levy and Goldberg, CoNLL, 2014.
