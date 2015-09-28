@@ -45,7 +45,6 @@ mvn compile
 ## Quiz 4
 
 * Create a wiki called `Word2Vec Explained`.
-* Explain how the negative sampling and hierarchical softmax algorithms work in terms of our codes in:
+* Explain how the negative sampling works for bag-of-words and skip-grams in terms of our codes in:
  * [Word2Vec](../blob/master/src/main/java/edu/emory/mathcs/nlp/vsm/Word2Vec.java).
  * [NegativeSampling](../blob/master/src/main/java/edu/emory/mathcs/nlp/vsm/optimizer/NegativeSampling.java).
- * [HierarchicalSoftmax](../blob/master/src/main/java/edu/emory/mathcs/nlp/vsm/optimizer/HierarchicalSoftmax.java).
