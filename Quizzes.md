@@ -41,3 +41,11 @@ mvn compile
 * Create unit tests for [`DEPNode`](../blob/master/src/main/java/edu/emory/mathcs/nlp/component/dep/DEPNode.java) under [`DEPNodeTest`](../blob/master/src/test/java/edu/emory/mathcs/nlp/component/dep/DEPNodeTest.java).
  * Fill the `test` method that assesses important methods in `DEPNode`.
 * The objective of this quiz is to be familiarized with the APIs in `DEPNode`, which is important for the homework #1.  There are many functionalities already built into this class so please take a close look at this class.
+
+## Quiz 4
+
+* Create a wiki called `Word2Vec explained`.
+* Explain how the negative sampling and hierarchical softmax algorithms work in terms of our codes in:
+ * [Word2Vec](../blob/master/src/main/java/edu/emory/mathcs/nlp/vsm/Word2Vec.java).
+ * NegativeSampling(../blob/master/src/main/java/edu/emory/mathcs/nlp/vsm/optimizer/NegativeSampling.java).
+ * HierarchicalSoftmax(../blob/master/src/main/java/edu/emory/mathcs/nlp/vsm/optimizer/HierarchicalSoftmax.java).
