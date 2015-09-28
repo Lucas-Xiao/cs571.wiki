@@ -9,7 +9,7 @@
 |09/16| [Structured prediction](http://mathcs.emory.edu/~choi/courses/cs571/slides/dependency_parsing.pdf) |  | [hw1](Homework-1) |
 |09/21| [Regression methods](http://mathcs.emory.edu/~choi/courses/cs571/slides/regression_methods.pdf) |  | [quiz 3](Quizzes#quiz-3) |
 |09/23| [Neural networks](http://mathcs.emory.edu/~choi/courses/cs571/slides/neural_network.pdf) |  |   |
-|09/28| [Word embeddings]() |  | quiz 4 |
+|09/28| [Word embeddings]() |  | [quiz 4](Quizzes#quiz-4) |
 |09/30| [Word embeddings]() |  |  |
 |10/05| [Word embeddings]() |  |  |
 |10/07| [Named entity recognition]() |  | hw 2 |
