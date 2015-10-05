@@ -9,7 +9,7 @@ Your task is to implement a dependency parser reaching to the state-of-the-art a
 * Evaluate the speed of your parser (tokens/sec. and sentences/sec.).
 * Write a report (4-8) pages in the [ACL format](http://acl2015.org/call_for_papers.html). Your report must include abstract, introduction, related work, approach, experiments, and conclusion.
 * Commit all your work to your Github repoistory.
-* Create a wiki page `Dependency Parsing` showing instructions of how to run your parser.
+* Create a wiki page `Dependency Parsing` showing instructions of how to run your parser. You must provide a pre-trained model that is ready to be run.
 
 ## Data format
 
